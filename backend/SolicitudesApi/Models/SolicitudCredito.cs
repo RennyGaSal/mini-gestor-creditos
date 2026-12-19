@@ -16,6 +16,7 @@ public class SolicitudCredito
     [Range(1, 120, ErrorMessage = "El plazo debe estar entre 1 y 120 meses.")]
     public int PlazoMeses { get; set; }
 
+    // Regla de Negocio: la cuota mensual no debe exceder el 40% de los ingresos
     private const decimal PorcentajeMaximoCuota = 0.40m;
 
     public decimal CalcularCuota()
